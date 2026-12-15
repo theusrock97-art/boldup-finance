@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#09090B"/>
+  <rect x="20" y="20" width="472" height="472" rx="96" stroke="#27272A" stroke-width="6"/>
+  <!-- BoldUp Red signature vertical pillar -->
+  <rect x="116" y="116" width="44" height="280" rx="10" fill="#E5192B"/>
+  <!-- Architectural geometric B upper and lower chambers -->
+  <path d="M188 116H296C346.81 116 384 148.2 384 194C384 221.5 369.5 244.5 346 256C374.5 267.5 396 293 396 326C396 373 356 396 300 396H188V344H294C321 344 338 332 338 310C338 288 320 278 292 278H188V230H286C312 230 328 218 328 197C328 176 312 168 286 168H188V116Z" fill="#FAFAFA"/>
+  <!-- Upward growth vector accent inside negative space -->
+  <path d="M352 108L404 108L404 160" stroke="#E5192B" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M336 176L400 112" stroke="#E5192B" stroke-width="22" stroke-linecap="round"/>
+</svg>
